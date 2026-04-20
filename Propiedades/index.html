@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flex y Grid</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Flex & Grid</h1>
+    <p>Guía rápida de las propiedades más utilizadas.</p>
+
+    <!-- FLEXBOX -->
+    <h2>FLEXBOX</h2>
+    <div class="cards">
+        
+        <!-- Direccion -->
+        <div class="card">
+            <h3>flex-direction</h3>
+            <div class="prop">
+                <span class="prop-name">row | column</span>
+                <p class="prop-desc">Define la dirección de los elementos (horizontal o vertical).</p>
+                <div class="demo" style="display: flex; flex-direction: row; gap: 5px;">
+                    <div class="item">1</div><div class="item b">2</div><div class="item c">3</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Justify content -->
+        <div class="card">
+            <h3>justify-content</h3>
+            <div class="prop">
+                <span class="prop-name">center | space-between</span>
+                <p class="prop-desc">Alinea los elementos a lo largo del eje principal.</p>
+                <div class="demo" style="display: flex; justify-content: space-between;">
+                    <div class="item">A</div><div class="item b">B</div><div class="item c">C</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Align items -->
+        <div class="card">
+            <h3>align-items</h3>
+            <div class="prop">
+                <span class="prop-name">center | stretch</span>
+                <p class="prop-desc">Alinea los elementos en el eje cruzado (verticalmente si es fila).</p>
+                <div class="demo" style="display: flex; align-items: center; gap: 5px; height: 50px;">
+                    <div class="item">1</div><div class="item b" style="padding: 10px;">2</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grow -->
+        <div class="card">
+            <h3>flex-grow</h3>
+            <div class="prop">
+                <span class="prop-name">0 | 1 | 2</span>
+                <p class="prop-desc">Define la capacidad de un elemento para crecer y llenar el espacio.</p>
+                <div class="demo" style="display: flex; gap: 5px;">
+                    <div class="item" style="flex-grow: 1;">Grow 1</div>
+                    <div class="item b" style="flex-grow: 2;">Grow 2</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wrap -->
+        <div class="card">
+            <h3>flex-wrap</h3>
+            <div class="prop">
+                <span class="prop-name">wrap | nowrap</span>
+                <p class="prop-desc">Permite que los elementos salten a una nueva línea si no caben.</p>
+                <div class="demo" style="display: flex; flex-wrap: wrap; gap: 5px;">
+                    <div class="item">Item</div><div class="item b">Item</div><div class="item c">Item</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- GRID -->
+    <h2>GRID</h2>
+    <div class="cards">
+
+        <!-- Grid Template -->
+        <div class="card">
+            <h3>grid-template-columns</h3>
+            <div class="prop">
+                <span class="prop-name grid">repeat(3, 1fr)</span>
+                <p class="prop-desc">Define el número y tamaño de las columnas.</p>
+                <div class="demo" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
+                    <div class="item">1</div><div class="item b">2</div><div class="item c">3</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gap -->
+        <div class="card">
+            <h3>gap (grid-gap)</h3>
+            <div class="prop">
+                <span class="prop-name grid">10px | 1rem</span>
+                <p class="prop-desc">Establece el espacio de separación entre celdas.</p>
+                <div class="demo" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <div class="item">1</div><div class="item b">2</div>
+                    <div class="item c">3</div><div class="item">4</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Column y el Row -->
+        <div class="card">
+            <h3>grid-column / row</h3>
+            <div class="prop">
+                <span class="prop-name grid">1 / 3 | span 2</span>
+                <p class="prop-desc">Controla la posición y cuántas celdas ocupa un elemento.</p>
+                <div class="demo" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px;">
+                    <div class="item" style="grid-column: 1 / 3;">Ocupa 2 col</div>
+                    <div class="item b">3</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Auto-Fit  y MinMax -->
+        <div class="card">
+            <h3>Responsive (auto-fit)</h3>
+            <div class="prop">
+                <span class="prop-name grid">minmax(100px, 1fr)</span>
+                <p class="prop-desc">Crea columnas que se ajustan solas al ancho de la pantalla.</p>
+                <div class="demo" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(80px, 1fr)); gap: 5px;">
+                    <div class="item">Auto</div><div class="item b">Auto</div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
